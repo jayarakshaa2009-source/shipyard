@@ -1,3 +1,4 @@
+// app/data/products.ts
 export interface Product {
   id: string;
   name: string;
@@ -24,6 +25,18 @@ export const products: Product[] = [
     specs: ["Knit upper", "Foam midsole", "320g per shoe", "Unisex sizing"],
   },
   {
+    id: "trail-blazer",
+    name: "Trail Blazer",
+    tagline: "Grippy off-road shoes for rough terrain.",
+    price: 149,
+    category: "Sneakers",
+    emoji: "🥾",
+    accent: "#4da674",
+    description:
+      "All-terrain trail shoes with aggressive lugs and a reinforced toe cap.",
+    specs: ["Deep lug outsole", "Reinforced toe", "Water-resistant", "Trail cushion"],
+  },
+  {
     id: "pulse-buds",
     name: "Pulse Buds",
     tagline: "Wireless earbuds with deep, clean bass.",
@@ -36,67 +49,67 @@ export const products: Product[] = [
     specs: ["Active noise cancel", "8h battery", "USB-C case", "IPX4 sweatproof"],
   },
   {
-    id: "trail-watch",
-    name: "Trail Watch",
-    tagline: "A rugged watch for routes beyond the pavement.",
+    id: "echo-speaker",
+    name: "Echo Speaker",
+    tagline: "A pocket speaker that fills a room.",
+    price: 59,
+    category: "Audio",
+    emoji: "🔊",
+    accent: "#ff7a59",
+    description:
+      "Portable wireless speaker delivering punchy sound in a compact body.",
+    specs: ["360-degree sound", "12h playtime", "Bluetooth 5.3", "USB-C charging"],
+  },
+  {
+    id: "time-keeper",
+    name: "Time Keeper",
+    tagline: "A smartwatch that tracks everything.",
     price: 199,
     category: "Wearables",
     emoji: "⌚",
-    accent: "#35b77a",
+    accent: "#3b82f6",
     description:
-      "A durable outdoor watch with GPS navigation and continuous activity tracking.",
-    specs: ["Built-in GPS", "14-day battery", "Water resistant", "Route tracking"],
+      "Everyday smartwatch with workout tracking, heart monitoring, and crisp notifications.",
+    specs: ["AMOLED display", "Heart & sleep tracking", "5 ATM water rating", "5-day battery"],
   },
   {
-    id: "nova-speaker",
-    name: "Nova Speaker",
-    tagline: "Room-filling sound in a compact travel speaker.",
+    id: "focus-band",
+    name: "Focus Band",
+    tagline: "A minimalist fitness tracker.",
     price: 69,
-    category: "Audio",
-    emoji: "🔊",
-    accent: "#ef6f91",
-    description:
-      "A portable wireless speaker tuned for clear vocals and balanced bass.",
-    specs: ["Bluetooth 5.3", "12h battery", "Stereo pairing", "Splash resistant"],
-  },
-  {
-    id: "city-pack",
-    name: "City Pack",
-    tagline: "A streamlined pack for workdays and weekends.",
-    price: 79,
-    category: "Gadgets",
-    emoji: "🎒",
-    accent: "#f0a85c",
-    description:
-      "A weather-resistant everyday backpack with a padded laptop sleeve.",
-    specs: ["18L capacity", "Laptop sleeve", "Recycled fabric", "Water resistant"],
-  },
-  {
-    id: "focus-glasses",
-    name: "Focus Glasses",
-    tagline: "Lightweight smart glasses for connected days.",
-    price: 149,
     category: "Wearables",
-    emoji: "👓",
-    accent: "#50b6bd",
+    emoji: "📿",
+    accent: "#10b981",
     description:
-      "Minimal smart glasses with open-ear audio and touch controls.",
-    specs: ["Open-ear audio", "Touch controls", "Voice assistant", "UV400 lenses"],
+      "Slim lightweight band for all-day activity, sleep insights, and battery longevity.",
+    specs: ["Lightweight strap", "Sleep & step tracking", "7-day battery", "Water-resistant"],
   },
   {
-    id: "dash-charge",
-    name: "Dash Charge",
-    tagline: "A pocket-sized fast charger for every device.",
+    id: "power-brick",
+    name: "Power Brick",
+    tagline: "A fast charger for every device.",
     price: 49,
     category: "Gadgets",
-    emoji: "⚡",
-    accent: "#d8a33d",
+    emoji: "🔋",
+    accent: "#f59e0b",
     description:
-      "A compact GaN wall charger with two ports and universal compatibility.",
-    specs: ["65W USB-C", "Dual port", "GaN technology", "Foldable plug"],
+      "Compact high-output charger with foldable prongs for laptops, phones, and earbuds.",
+    specs: ["65W USB-C PD", "Foldable prongs", "GaN compact build", "Overheat protection"],
+  },
+  {
+    id: "clip-cam",
+    name: "Clip Cam",
+    tagline: "A tiny action camera for any adventure.",
+    price: 119,
+    category: "Gadgets",
+    emoji: "📷",
+    accent: "#ec4899",
+    description:
+      "Pocket-sized clip camera built for hands-free POV shots on trails and trips.",
+    specs: ["Compact clip mount", "Stabilized video", "USB-C fast charge", "Weather-ready"],
   },
 ];
 
 export function getProduct(id: string): Product | undefined {
-  return products.find((product) => product.id === id);
+  return products.find((p) => p.id === id);
 }

@@ -1,3 +1,4 @@
+// app/page.tsx
 import ProductCard from "./components/ProductCard";
 import { products } from "./data/products";
 
